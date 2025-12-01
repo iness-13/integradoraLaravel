@@ -1,0 +1,13 @@
+# --- Laravel ---
+/backend-laravel/vendor/
+/backend-laravel/node_modules/
+backend-laravel/.env
+
+# --- Flutter ---
+/app-flutter/.dart_tool/
+/app-flutter/.idea/
+/app-flutter/build/
+/app-flutter/.flutter-plugins
+/app-flutter/.flutter-plugins-dependencies
+/app-flutter/.packages
+app-flutter/pubspec.lock
